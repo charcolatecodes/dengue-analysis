@@ -2,7 +2,7 @@
 
 An interactive Tableau dashboard investigating how climate and dengue incidence relate, and how dengue cases are distributed across Singapore geographically and over the year for the past decade, with policy recommendations for student public health.
 
-#Context
+## Context
 
 Developed with an ex-colleague in our own time, for the Singapore public service data visual analytics competition 2022, which assessed data storytelling and recommendations. This involved combining data from multiple international and Singapore-based sources, performing data preparation and analysis using Python, and developing an interactive Tableau dashboard to communicate the findings. The entry placed 3rd overall. 
 
@@ -48,14 +48,14 @@ Developed with an ex-colleague in our own time, for the Singapore public service
 ## Data sources
 
 The analysis incorporated publicly available information from:
--	NASA – Global Temperature 
--	Our World in Data – Global Precipitation Anomaly
--	WHO – Global Dengue Surveillance 
--	Singapore data.gov.sg – Weekly Infectious Disease Bulletin Cases
--	Singapore data.gov.sg – Weekly Dengue and Dengue Haemorrhagic Fever Cases
--	Singapore data.gov.sg – General information of schools
--	Singapore NEA – Historical Climate Data
--	Singapore NEA – Dengue Clusters
+- [NASA: Global Temperature](https://science.nasa.gov/earth/explore/earth-indicators/global-temperature/)
+- [Our World in Data: Global Precipitation Anomaly](https://ourworldindata.org/grapher/global-precipitation-anomaly)
+- [WHO: Global Dengue Surveillance Dashboard](https://worldhealthorg.shinyapps.io/dengue_global/)
+- [Singapore data.gov.sg – Weekly Infectious Disease Bulletin Cases](https://data.gov.sg/datasets/d_ca168b2cb763640d72c4600a68f9909e/view)
+-	[Singapore data.gov.sg – Weekly Dengue and Dengue Haemorrhagic Fever Cases](https://data.gov.sg/datasets/d_ac1eecf0886ff0bceefbc51556247015/view)
+-	[Singapore data.gov.sg – General information of schools](https://data.gov.sg/datasets/d_688b934f82c1059ed0a6993d2a829089/view)
+-	[Singapore NEA – Historical Climate Data](https://data.gov.sg/datasets/d_03bb2eb67ad645d0188342fa74ad7066/view)
+-	[Singapore NEA – Dengue Clusters](https://data.gov.sg/datasets?query=dengue&resultId=d_dbfabf16158d1b0e1c420627c0819168)
 
 Data is from public sources, listed above and credited to their publishers. The Tableau workbook is not included in this repository because it embeds extracted data.
 
