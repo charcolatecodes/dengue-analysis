@@ -18,7 +18,7 @@ Developed with an ex-colleague in our own time, for the Singapore public service
 - A proactive approach: focus on areas rising in dengue case rank over the years
 - Concentrate anti-dengue efforts on the peak months, May to July
 
-## Dashboard Preview
+## Dashboard preview
 
 ![Dashboard 1: global temperature and dengue cases](screenshots/db1.png)
 
@@ -40,11 +40,6 @@ Developed with an ex-colleague in our own time, for the Singapore public service
 
 *Further recommendations, the link between climate change, and areas for further research.*
 
-## Tools used
-- Python: data integration, preparation and processing
-- Tableau: interactive data visualisation
-- Excel/CSV: data sources and intermediate datasets
-
 ## Data sources
 
 The analysis incorporated publicly available information from:
@@ -59,13 +54,20 @@ The analysis incorporated publicly available information from:
 
 Data is from public sources, listed above and credited to their publishers. The Tableau workbook is not included in this repository because it embeds extracted data.
 
+## Limitations
+
+- Global temperature and cumulative dengue cases both rise over time, so their relationship shows that they move together, not that one causes the other.
+- The explanations for Singapore's pattern (urbanisation, COVID-19) are hypotheses and were not tested in the analysis.
+- The analysis uses public data available at the time of the competition (2022) and has not been updated since.
+  
+## Tools
+- Python: data integration, preparation and processing
+- Tableau: interactive data visualisation
+- Excel/CSV: data sources and intermediate datasets
+
 ## Repository structure
 
 ```
 ├── README.md
 └── screenshots/
 ```
-
-## License
-© 2022 Charlotte Chng and Lim Ghim Siang. All rights reserved.
-
